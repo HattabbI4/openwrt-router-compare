@@ -67,6 +67,7 @@ Nokia EA0326GMP,MT7981B,2,1.3 ГГц,Wi-Fi 6,128 MB NAND,256 MB DDR3,5 внеш�
 Nokia XG-040G-MD,AN7581DT|good,4|good,1.2 ГГц[10],Нет|warn,256 MB NAND,512 MB DDR4,Нет,1x 2.5G,"1x USB 2.0, 1x USB 3.0|good",Да (2x GPIO)|good,Нет,4,Настольный,Китай
 Nokia XG-040G-MF,AN7583DT,2,1.2 ГГц[10],Нет|warn,256 MB NAND,512 MB DDR4,Нет,1x 2.5G,"1x USB 2.0, 1x USB 3.0|good",Да (2x GPIO)|good,Нет,4,Настольный,Китай
 OpenWrt One,MT7981B,2,1.3 ГГц,Wi-Fi 6,256 MB NAND[21],1024 MB DDR4|good,3 внешних,1x 2.5G,USB 2.0 + M.2 NVMe,Да|good,Да (WAN)|good,2,Компактный,Китай
+Oray PGY-X1Pro,MT7981B,2,1.3 ГГц,Wi-Fi 6,128 NAND,512 MB DDR3,2 внешних + 1 внутр.,1x 2.5G,USB 3.0|good,Да[2]|warn,Нет,2,Компактный,Маркетплейсы / Китай
 Qihoo 360T7,MT7981B,2,1.3 ГГц,Wi-Fi 6,128 MB NAND,256 MB DDR3,5 внешних,Нет,Нет,Нет,Нет,4,Настольный,Китай
 Quantum Fiber Q1000K[16],AN7581SIT|good,4|good,1.3 ГГц,Нет|warn,512 MB NAND|good,512 MB DDR4,Нет,1x 10G|good,Нет,Нет,Нет,2,Настольный,Китай
 Redmi AX6000 (RB06),MT7986A|good,4|good,2.0 ГГц|good,Wi-Fi 6,128 MB NAND,512 MB DDR4,4 внешних,Нет,Нет,Нет,Нет,4,Настольный,Маркетплейсы / Китай
